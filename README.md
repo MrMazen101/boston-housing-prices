@@ -5,7 +5,7 @@
 A decision tree that estimates a home's price from its number of rooms, the neighbourhood's poverty level
 and the students per teacher in local schools. The app also shows how far to trust the estimate.
 
-![Boston housing app](docs/app.png)
+![The estimate changes with rooms, poverty level and class size](docs/demo.gif)
 
 ## Results
 
